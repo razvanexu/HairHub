@@ -15,7 +15,7 @@ function ServiceTypeForm() {
         setSuccess(false);
 
         try {
-            const response = await fetch("http://localhost:8080/service-type", {
+            const response = await fetch("/api/service-type", {
                 method: "POST",
                 headers: {"Content-Type": "application/json"},
                 body: JSON.stringify({name, price: Number(price), duration: Number(duration), description}),

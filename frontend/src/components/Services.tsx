@@ -16,7 +16,7 @@ function Services() {
     const [error, setError] = useState(false);
 
     useEffect(() => {
-        fetch("http://localhost:8080/service-type")
+        fetch("/api/service-type")
             .then(res => res.json())
             .then(data => setServices(data))
             .catch(() => setError(true))

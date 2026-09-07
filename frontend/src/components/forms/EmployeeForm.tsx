@@ -14,7 +14,7 @@ function EmployeeForm() {
         setSuccess(false)
 
         try {
-            const response = await fetch("http://localhost:8080/employee", {
+            const response = await fetch("/api/employee", {
                 method: "POST",
                 headers: {"Content-Type": "application/json"},
                 body: JSON.stringify({name, phone, email}),
